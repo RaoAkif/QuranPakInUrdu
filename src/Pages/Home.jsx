@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { paraData } from '../../paraData';
-import goldSeal from '../assets/images/islamic_gold_seal_1791997211910.jpg';
-import portalArch from '../assets/images/splash_portal_islamic_1791997211558.jpg';
+import goldSeal from '../assets/images/islamic_gold_seal_1791997211910.png';
+import portalArch from '../assets/images/splash_portal_islamic_1791997211558.png';
 import '../App.css';
 
 export const Home = () => {
